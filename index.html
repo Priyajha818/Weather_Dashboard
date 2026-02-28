@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Modern Weather Dashboard</title>
+    <meta name="description"
+        content="A premium, interactive weather dashboard designed by Priya Jha. Seamless forecasting with modern aesthetics.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="weather-clear">
+    <div class="background-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">SkyCast</div>
+        <div class="search-container">
+            <input type="text" id="citySearch" placeholder="Search for a city...">
+            <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="credits">Created by Priya Jha</div>
+    </nav>
+
+    <main class="dashboard-container">
+        <!-- Main Weather Card -->
+        <section class="main-card glass-panel" id="weatherDisplay">
+            <div class="location-dateTime">
+                <h1 id="cityName">London</h1>
+                <p id="currentDate">Sunday, 01 March 2026</p>
+            </div>
+
+            <div class="temp-display">
+                <div class="weather-icon">
+                    <i id="mainIcon" class="fa-solid fa-sun"></i>
+                </div>
+                <div class="temp-info">
+                    <h2 id="currentTemp">21°C</h2>
+                    <p id="weatherDesc">Clear Sky</p>
+                </div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <span id="humidity">45%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <span id="windSpeed">12 km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-eye"></i>
+                    <div>
+                        <span id="visibility">10 km</span>
+                        <p>Visibility</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <div>
+                        <span id="pressure">1012 hPa</span>
+                        <p>Pressure</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sidebar / Secondary Info -->
+        <aside class="side-panel">
+            <div class="forecast-container glass-panel">
+                <h3>7-Day Forecast</h3>
+                <div class="forecast-list" id="forecastList">
+                    <!-- Forecast items will be injected here -->
+                </div>
+            </div>
+
+            <div class="highlights-grid">
+                <div class="highlight-card glass-panel">
+                    <h3>UV Index</h3>
+                    <div class="highlight-val">4 Moderate</div>
+                    <div class="uv-bar">
+                        <div class="uv-fill" style="width: 40%"></div>
+                    </div>
+                </div>
+                <div class="highlight-card glass-panel">
+                    <h3>Sunrise & Sunset</h3>
+                    <div class="sun-times">
+                        <div class="sun-event">
+                            <i class="fa-solid fa-sun-plant-wilt"></i>
+                            <span>06:42 AM</span>
+                        </div>
+                        <div class="sun-event">
+                            <i class="fa-solid fa-moon"></i>
+                            <span>05:58 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
